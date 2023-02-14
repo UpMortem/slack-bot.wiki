@@ -35,7 +35,7 @@
     },
     "settings": {
         "event_subscriptions": {
-            "request_url": "https://<TBD>.upmortem.com/slack/events",
+            "request_url": "https://tbd.upmortem.com/slack/events",
             "bot_events": [
                 "app_mention",
                 "message.im"
@@ -68,7 +68,7 @@ Copy this or remember where to find it.
      
     You can copy config from existing deployment. Only change service name and secrets sections. Add secrets copied above into google KMS first. Go to cloud DNS and add a new routing rule to this service.
 
-8. Once you add the routing url, grab your url and paste it back into the manifest file by going to `App manifest tab` in your slack admin site. Replace `<TBD>` with the url. Save.
+8. Once you add the routing url, grab your url and paste it back into the manifest file by going to `App manifest tab` in your slack admin site. Replace `tbd` with the url. Save.
 
 9. Verify this url from the alert banner on top.
 
