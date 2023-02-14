@@ -35,7 +35,7 @@
     },
     "settings": {
         "event_subscriptions": {
-            "request_url": "<TBD>/slack/events",
+            "request_url": "https://<TBD>.upmortem.com/slack/events",
             "bot_events": [
                 "app_mention",
                 "message.im"
