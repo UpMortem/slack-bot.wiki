@@ -10,6 +10,52 @@
         "name": "Haly"
     },
     "features": {
+{
+    "display_information": {
+        "name": "Haly"
+    },
+    "features": {
+        "app_home": {
+            "home_tab_enabled": false,
+            "messages_tab_enabled": true,
+            "messages_tab_read_only_enabled": false
+        },
+        "bot_user": {
+            "display_name": "Haly",
+            "always_online": false
+        }
+    },
+    "oauth_config": {
+        "scopes": {
+            "bot": [
+                "app_mentions:read",
+                "channels:history",
+                "chat:write",
+                "groups:history",
+                "im:history",
+                "im:read",
+                "im:write",
+                "mpim:history",
+                "mpim:read",
+                "mpim:write",
+                "users:read",
+                "groups:write"
+            ]
+        }
+    },
+    "settings": {
+        "event_subscriptions": {
+            "request_url": "https://tbd.com/slack/events",
+            "bot_events": [
+                "app_mention",
+                "message.im"
+            ]
+        },
+        "org_deploy_enabled": false,
+        "socket_mode_enabled": false,
+        "token_rotation_enabled": false
+    }
+}
         "bot_user": {
             "display_name": "Haly",
             "always_online": false
@@ -60,16 +106,16 @@ Copy this or remember where to find it.
 
 6. Get customers openai key from https://platform.openai.com/overview
 
-7. Create a new CloudRun deployment of haly slack-bot, provision three secrets after obtaining them from customer. We wouldn't need the first 
+7. [Engineering or Devops can do this]Create a new CloudRun deployment of haly slack-bot, provision three secrets after obtaining them from customer. We wouldn't need the first 
    two keys if we weren't side-loading.
      * `SLACK_BOT_TOKEN`
      * `SLACK_SIGNING_SECRET`
      * `OPENAI_API_KEY`
      
-    You can copy config from existing deployment. Only change service name and secrets sections. Add secrets copied above into google KMS first. Go to cloud DNS and add a new routing rule to this service.
+    You can copy config from existing deployment. Only change service name and secrets sections. Add secrets copied above into google KMS first. Go to cloud DNS and add a new routing rule to this service. Create a new load balancer routing rule to talk to this new service.
 
-8. Once you add the routing url, grab your url and paste it back into the manifest file by going to `App manifest tab` in your slack admin site. Replace `tbd` with the url. Save.
+8. Once you add the routing url, grab your url and paste it back into the manifest file by going to `App manifest tab` in your slack admin site. Replace `tbd.com` with the url. Save.
 
-9. Verify this url from the alert banner on top.
+9. click Verify this url from the alert banner on top.
 
 10. you should be able to talk to haly in our clients slack org
