@@ -7,12 +7,8 @@
 ```
 {
     "display_information": {
-        "name": "Haly"
-    },
-    "features": {
-{
-    "display_information": {
-        "name": "Haly"
+        "name": "Haly",
+        "background_color": "#1d2233"
     },
     "features": {
         "app_home": {
@@ -46,42 +42,6 @@
     "settings": {
         "event_subscriptions": {
             "request_url": "https://tbd.com/slack/events",
-            "bot_events": [
-                "app_mention",
-                "message.im"
-            ]
-        },
-        "org_deploy_enabled": false,
-        "socket_mode_enabled": false,
-        "token_rotation_enabled": false
-    }
-}
-        "bot_user": {
-            "display_name": "Haly",
-            "always_online": false
-        }
-    },
-    "oauth_config": {
-        "scopes": {
-            "bot": [
-                "app_mentions:read",
-                "channels:history",
-                "chat:write",
-                "groups:history",
-                "im:history",
-                "im:read",
-                "im:write",
-                "mpim:history",
-                "mpim:read",
-                "mpim:write",
-                "users:read",
-                "groups:write"
-            ]
-        }
-    },
-    "settings": {
-        "event_subscriptions": {
-            "request_url": "https://tbd.upmortem.com/slack/events",
             "bot_events": [
                 "app_mention",
                 "message.im"
